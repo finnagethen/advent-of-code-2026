@@ -37,9 +37,13 @@ $(BUILD_DIR)/%.c.o: %.c
 	mkdir -p $(dir $@)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
 
-.PHONY: clean
+run: $(BUILD_DIR)/$(TARGET_EXEC)
+	./$<
+
 clean:
 	rm -r $(BUILD_DIR)
+
+.PHONY: clean run
 
 # Include the .d makefiles. The - at the front suppresses the errors of missing
 # Makefiles. Initially, all the .d files will be missing, and we don't want those

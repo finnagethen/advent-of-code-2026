@@ -13,7 +13,7 @@ int comp(const void* a, const void* b) {
 }
 
 int main() {
-    const char* filename = "input.txt";
+    const char* filename = "src/input.txt";
     
     // Open the file and read it's input.
     FILE* file = fopen(filename, "r");

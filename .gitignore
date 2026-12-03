@@ -1,2 +1,4 @@
 # Ignore all build folders regardless of depth.
 **/build/
+
+.clangd
